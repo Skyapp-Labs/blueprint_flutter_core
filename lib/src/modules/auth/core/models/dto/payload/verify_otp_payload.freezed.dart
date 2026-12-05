@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'verify_otp_payload.dart';
@@ -9,6 +9,7 @@ part of 'verify_otp_payload.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $VerifyOtpPayloadCopyWith<VerifyOtpPayload> get copyWith => _$VerifyOtpPayloadCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerifyOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.otp, otp) || other.otp == otp));
+  final _this = this as VerifyOtpPayload;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerifyOtpPayload&&(identical(other.verificationId, _this.verificationId) || other.verificationId == _this.verificationId)&&(identical(other.otp, _this.otp) || other.otp == _this.otp));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationId,otp);
+int get hashCode {
+  final _this = this as VerifyOtpPayload;
+  return Object.hash(runtimeType,_this.verificationId,_this.otp);
+}
 
 @override
 String toString() {
-  return 'VerifyOtpPayload(verificationId: $verificationId, otp: $otp)';
+  final _this = this as VerifyOtpPayload;
+  return 'VerifyOtpPayload(verificationId: ${_this.verificationId}, otp: ${_this.otp})';
 }
 
 
@@ -66,7 +72,7 @@ class _$VerifyOtpPayloadCopyWithImpl<$Res>
 /// Create a copy of VerifyOtpPayload
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? verificationId = null,Object? otp = null,}) {
-  return _then(_self.copyWith(
+  return _then(VerifyOtpPayload(
 verificationId: null == verificationId ? _self.verificationId : verificationId // ignore: cast_nullable_to_non_nullable
 as String,otp: null == otp ? _self.otp : otp // ignore: cast_nullable_to_non_nullable
 as String,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerifyOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.otp, otp) || other.otp == otp));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerifyOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.otp, otp) || other.otp == otp));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationId,otp);
+int get hashCode {
+    return Object.hash(runtimeType,verificationId,otp);
+}
 
 @override
 String toString() {
-  return 'VerifyOtpPayload(verificationId: $verificationId, otp: $otp)';
+    return 'VerifyOtpPayload(verificationId: $verificationId, otp: $otp)';
 }
 
 

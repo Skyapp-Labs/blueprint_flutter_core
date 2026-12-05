@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'signup_payload.dart';
@@ -9,14 +9,14 @@ part of 'signup_payload.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$SignupPayload {
 
- String? get verificationToken; String? get email; String? get password; String? get phoneNumber;// String? countryCode,
- SignupProfilePayload get profile;
+ String? get verificationToken; String? get email; String? get password; String? get phoneNumber; SignupProfilePayload get profile;
 /// Create a copy of SignupPayload
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -29,16 +29,21 @@ $SignupPayloadCopyWith<SignupPayload> get copyWith => _$SignupPayloadCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SignupPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken)&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.profile, profile) || other.profile == profile));
+  final _this = this as SignupPayload;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SignupPayload&&(identical(other.verificationToken, _this.verificationToken) || other.verificationToken == _this.verificationToken)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.password, _this.password) || other.password == _this.password)&&(identical(other.phoneNumber, _this.phoneNumber) || other.phoneNumber == _this.phoneNumber)&&(identical(other.profile, _this.profile) || other.profile == _this.profile));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationToken,email,password,phoneNumber,profile);
+int get hashCode {
+  final _this = this as SignupPayload;
+  return Object.hash(runtimeType,_this.verificationToken,_this.email,_this.password,_this.phoneNumber,_this.profile);
+}
 
 @override
 String toString() {
-  return 'SignupPayload(verificationToken: $verificationToken, email: $email, password: $password, phoneNumber: $phoneNumber, profile: $profile)';
+  final _this = this as SignupPayload;
+  return 'SignupPayload(verificationToken: ${_this.verificationToken}, email: ${_this.email}, password: ${_this.password}, phoneNumber: ${_this.phoneNumber}, profile: ${_this.profile})';
 }
 
 
@@ -67,7 +72,7 @@ class _$SignupPayloadCopyWithImpl<$Res>
 /// Create a copy of SignupPayload
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? verificationToken = freezed,Object? email = freezed,Object? password = freezed,Object? phoneNumber = freezed,Object? profile = null,}) {
-  return _then(_self.copyWith(
+  return _then(SignupPayload(
 verificationToken: freezed == verificationToken ? _self.verificationToken : verificationToken // ignore: cast_nullable_to_non_nullable
 as String?,email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String?,password: freezed == password ? _self.password : password // ignore: cast_nullable_to_non_nullable
@@ -221,7 +226,6 @@ class _SignupPayload implements SignupPayload {
 @override final  String? email;
 @override final  String? password;
 @override final  String? phoneNumber;
-// String? countryCode,
 @override@JsonKey() final  SignupProfilePayload profile;
 
 /// Create a copy of SignupPayload
@@ -237,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SignupPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken)&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.profile, profile) || other.profile == profile));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SignupPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken)&&(identical(other.email, email) || other.email == email)&&(identical(other.password, password) || other.password == password)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.profile, profile) || other.profile == profile));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationToken,email,password,phoneNumber,profile);
+int get hashCode {
+    return Object.hash(runtimeType,verificationToken,email,password,phoneNumber,profile);
+}
 
 @override
 String toString() {
-  return 'SignupPayload(verificationToken: $verificationToken, email: $email, password: $password, phoneNumber: $phoneNumber, profile: $profile)';
+    return 'SignupPayload(verificationToken: $verificationToken, email: $email, password: $password, phoneNumber: $phoneNumber, profile: $profile)';
 }
 
 

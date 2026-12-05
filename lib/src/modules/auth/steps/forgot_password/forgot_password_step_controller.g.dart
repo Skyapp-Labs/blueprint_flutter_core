@@ -54,7 +54,7 @@ abstract class _$ForgotPasswordStepController
   ForgotPasswordStepState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref =
         this.ref as $Ref<ForgotPasswordStepState, ForgotPasswordStepState>;
     final element =
@@ -65,6 +65,6 @@ abstract class _$ForgotPasswordStepController
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

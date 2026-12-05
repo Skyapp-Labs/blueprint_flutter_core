@@ -16,7 +16,12 @@ typedef FxNotificationsStateCopyWithFn =
       int currentPage,
     });
 
-const Object _fxNotificationsStateCopyWithPlaceholder = Object();
+final class _FxNotificationsStateCopyWithPlaceholder {
+  const _FxNotificationsStateCopyWithPlaceholder();
+}
+
+const Object _fxNotificationsStateCopyWithPlaceholder =
+    _FxNotificationsStateCopyWithPlaceholder();
 
 extension FxNotificationsStateCopyWith on FxNotificationsState {
   FxNotificationsStateCopyWithFn get copyWith {
@@ -56,6 +61,6 @@ extension FxNotificationsStateCopyWith on FxNotificationsState {
       );
     }
 
-    return copyWithFn as FxNotificationsStateCopyWithFn;
+    return copyWithFn;
   }
 }

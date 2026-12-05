@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'refresh_otp_payload.dart';
@@ -9,6 +9,7 @@ part of 'refresh_otp_payload.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RefreshOtpPayloadCopyWith<RefreshOtpPayload> get copyWith => _$RefreshOtpPayloa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RefreshOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId));
+  final _this = this as RefreshOtpPayload;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RefreshOtpPayload&&(identical(other.verificationId, _this.verificationId) || other.verificationId == _this.verificationId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationId);
+int get hashCode {
+  final _this = this as RefreshOtpPayload;
+  return Object.hash(runtimeType,_this.verificationId);
+}
 
 @override
 String toString() {
-  return 'RefreshOtpPayload(verificationId: $verificationId)';
+  final _this = this as RefreshOtpPayload;
+  return 'RefreshOtpPayload(verificationId: ${_this.verificationId})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RefreshOtpPayloadCopyWithImpl<$Res>
 /// Create a copy of RefreshOtpPayload
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? verificationId = null,}) {
-  return _then(_self.copyWith(
+  return _then(RefreshOtpPayload(
 verificationId: null == verificationId ? _self.verificationId : verificationId // ignore: cast_nullable_to_non_nullable
 as String,
   ));
@@ -227,16 +233,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RefreshOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RefreshOtpPayload&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationId);
+int get hashCode {
+    return Object.hash(runtimeType,verificationId);
+}
 
 @override
 String toString() {
-  return 'RefreshOtpPayload(verificationId: $verificationId)';
+    return 'RefreshOtpPayload(verificationId: $verificationId)';
 }
 
 

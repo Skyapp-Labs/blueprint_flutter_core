@@ -27,7 +27,12 @@ typedef FxDockStyleCopyWithFn =
       Duration animationDuration,
     });
 
-const Object _fxDockStyleCopyWithPlaceholder = Object();
+final class _FxDockStyleCopyWithPlaceholder {
+  const _FxDockStyleCopyWithPlaceholder();
+}
+
+const Object _fxDockStyleCopyWithPlaceholder =
+    _FxDockStyleCopyWithPlaceholder();
 
 extension FxDockStyleCopyWith on FxDockStyle {
   FxDockStyleCopyWithFn get copyWith {
@@ -112,6 +117,6 @@ extension FxDockStyleCopyWith on FxDockStyle {
       );
     }
 
-    return copyWithFn as FxDockStyleCopyWithFn;
+    return copyWithFn;
   }
 }

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'fx_notification.dart';
@@ -9,6 +9,7 @@ part of 'fx_notification.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FxNotificationCopyWith<FxNotification> get copyWith => _$FxNotificationCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxNotification&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.body, body) || other.body == body)&&(identical(other.read, read) || other.read == read)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as FxNotification;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxNotification&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.body, _this.body) || other.body == _this.body)&&(identical(other.read, _this.read) || other.read == _this.read)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,body,read,createdAt,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as FxNotification;
+  return Object.hash(runtimeType,_this.id,_this.title,_this.body,_this.read,_this.createdAt,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'FxNotification(id: $id, title: $title, body: $body, read: $read, createdAt: $createdAt, data: $data)';
+  final _this = this as FxNotification;
+  return 'FxNotification(id: ${_this.id}, title: ${_this.title}, body: ${_this.body}, read: ${_this.read}, createdAt: ${_this.createdAt}, data: ${_this.data})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FxNotificationCopyWithImpl<$Res>
 /// Create a copy of FxNotification
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? body = null,Object? read = null,Object? createdAt = null,Object? data = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FxNotification(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as String,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.id,_that.title,_that.body,_that.read,_that.createdAt,_that
 @JsonSerializable()
 
 class _FxNotification implements FxNotification {
-  const _FxNotification({required this.id, required this.title, required this.body, this.read = false, required this.createdAt, final  Map<String, dynamic>? data}): _data = data;
+  const _FxNotification({required this.id, required this.title, required this.body, this.read = false, required this.createdAt,  Map<String, dynamic>? data}): _data = data;
   factory _FxNotification.fromJson(Map<String, dynamic> json) => _$FxNotificationFromJson(json);
 
 @override final  String id;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxNotification&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.body, body) || other.body == body)&&(identical(other.read, read) || other.read == read)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxNotification&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.body, body) || other.body == body)&&(identical(other.read, read) || other.read == read)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,body,read,createdAt,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,id,title,body,read,createdAt,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'FxNotification(id: $id, title: $title, body: $body, read: $read, createdAt: $createdAt, data: $data)';
+    return 'FxNotification(id: $id, title: $title, body: $body, read: $read, createdAt: $createdAt, data: $data)';
 }
 
 

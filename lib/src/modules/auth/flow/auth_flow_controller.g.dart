@@ -48,7 +48,7 @@ abstract class _$AuthFlowController extends $Notifier<AuthFlowState> {
   AuthFlowState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AuthFlowState, AuthFlowState>;
     final element =
         ref.element
@@ -58,6 +58,6 @@ abstract class _$AuthFlowController extends $Notifier<AuthFlowState> {
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

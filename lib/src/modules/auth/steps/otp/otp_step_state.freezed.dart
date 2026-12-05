@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'otp_step_state.dart';
@@ -9,6 +9,7 @@ part of 'otp_step_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $OtpStepStateCopyWith<OtpStepState> get copyWith => _$OtpStepStateCopyWithImpl<O
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is OtpStepState&&(identical(other.otp, otp) || other.otp == otp)&&(identical(other.resendToken, resendToken) || other.resendToken == resendToken)&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
+  final _this = this as OtpStepState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is OtpStepState&&(identical(other.otp, _this.otp) || other.otp == _this.otp)&&(identical(other.resendToken, _this.resendToken) || other.resendToken == _this.resendToken)&&(identical(other.verificationId, _this.verificationId) || other.verificationId == _this.verificationId)&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,otp,resendToken,verificationId,isLoading,error);
+int get hashCode {
+  final _this = this as OtpStepState;
+  return Object.hash(runtimeType,_this.otp,_this.resendToken,_this.verificationId,_this.isLoading,_this.error);
+}
 
 @override
 String toString() {
-  return 'OtpStepState(otp: $otp, resendToken: $resendToken, verificationId: $verificationId, isLoading: $isLoading, error: $error)';
+  final _this = this as OtpStepState;
+  return 'OtpStepState(otp: ${_this.otp}, resendToken: ${_this.resendToken}, verificationId: ${_this.verificationId}, isLoading: ${_this.isLoading}, error: ${_this.error})';
 }
 
 
@@ -63,7 +69,7 @@ class _$OtpStepStateCopyWithImpl<$Res>
 /// Create a copy of OtpStepState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? otp = freezed,Object? resendToken = freezed,Object? verificationId = freezed,Object? isLoading = null,Object? error = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(OtpStepState(
 otp: freezed == otp ? _self.otp : otp // ignore: cast_nullable_to_non_nullable
 as String?,resendToken: freezed == resendToken ? _self.resendToken : resendToken // ignore: cast_nullable_to_non_nullable
 as String?,verificationId: freezed == verificationId ? _self.verificationId : verificationId // ignore: cast_nullable_to_non_nullable
@@ -229,16 +235,18 @@ _$OtpStepStateCopyWith<_OtpStepState> get copyWith => __$OtpStepStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _OtpStepState&&(identical(other.otp, otp) || other.otp == otp)&&(identical(other.resendToken, resendToken) || other.resendToken == resendToken)&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _OtpStepState&&(identical(other.otp, otp) || other.otp == otp)&&(identical(other.resendToken, resendToken) || other.resendToken == resendToken)&&(identical(other.verificationId, verificationId) || other.verificationId == verificationId)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,otp,resendToken,verificationId,isLoading,error);
+int get hashCode {
+    return Object.hash(runtimeType,otp,resendToken,verificationId,isLoading,error);
+}
 
 @override
 String toString() {
-  return 'OtpStepState(otp: $otp, resendToken: $resendToken, verificationId: $verificationId, isLoading: $isLoading, error: $error)';
+    return 'OtpStepState(otp: $otp, resendToken: $resendToken, verificationId: $verificationId, isLoading: $isLoading, error: $error)';
 }
 
 

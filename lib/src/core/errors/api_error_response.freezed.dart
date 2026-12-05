@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'api_error_response.dart';
@@ -9,6 +9,7 @@ part of 'api_error_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ApiErrorResponseCopyWith<ApiErrorResponse> get copyWith => _$ApiErrorResponseCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ApiErrorResponse&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.error, error) || other.error == error)&&(identical(other.requestId, requestId) || other.requestId == requestId));
+  final _this = this as ApiErrorResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ApiErrorResponse&&(identical(other.statusCode, _this.statusCode) || other.statusCode == _this.statusCode)&&(identical(other.message, _this.message) || other.message == _this.message)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.requestId, _this.requestId) || other.requestId == _this.requestId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,statusCode,message,error,requestId);
+int get hashCode {
+  final _this = this as ApiErrorResponse;
+  return Object.hash(runtimeType,_this.statusCode,_this.message,_this.error,_this.requestId);
+}
 
 @override
 String toString() {
-  return 'ApiErrorResponse(statusCode: $statusCode, message: $message, error: $error, requestId: $requestId)';
+  final _this = this as ApiErrorResponse;
+  return 'ApiErrorResponse(statusCode: ${_this.statusCode}, message: ${_this.message}, error: ${_this.error}, requestId: ${_this.requestId})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ApiErrorResponseCopyWithImpl<$Res>
 /// Create a copy of ApiErrorResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? statusCode = null,Object? message = null,Object? error = null,Object? requestId = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ApiErrorResponse(
 statusCode: null == statusCode ? _self.statusCode : statusCode // ignore: cast_nullable_to_non_nullable
 as int,message: null == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
 as String,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApiErrorResponse&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.error, error) || other.error == error)&&(identical(other.requestId, requestId) || other.requestId == requestId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApiErrorResponse&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.message, message) || other.message == message)&&(identical(other.error, error) || other.error == error)&&(identical(other.requestId, requestId) || other.requestId == requestId));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,statusCode,message,error,requestId);
+int get hashCode {
+    return Object.hash(runtimeType,statusCode,message,error,requestId);
+}
 
 @override
 String toString() {
-  return 'ApiErrorResponse(statusCode: $statusCode, message: $message, error: $error, requestId: $requestId)';
+    return 'ApiErrorResponse(statusCode: $statusCode, message: $message, error: $error, requestId: $requestId)';
 }
 
 

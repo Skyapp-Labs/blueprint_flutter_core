@@ -48,7 +48,7 @@ abstract class _$SignupStepController extends $Notifier<SignupStepState> {
   SignupStepState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<SignupStepState, SignupStepState>;
     final element =
         ref.element
@@ -58,6 +58,6 @@ abstract class _$SignupStepController extends $Notifier<SignupStepState> {
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

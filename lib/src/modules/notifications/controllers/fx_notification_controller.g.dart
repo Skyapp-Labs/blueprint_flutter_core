@@ -49,7 +49,7 @@ abstract class _$FxNotificationController
   FxNotificationsState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<FxNotificationsState, FxNotificationsState>;
     final element =
         ref.element
@@ -59,6 +59,6 @@ abstract class _$FxNotificationController
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
