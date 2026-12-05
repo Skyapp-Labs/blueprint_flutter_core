@@ -5,6 +5,17 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 3.0.0
+
+### Breaking
+
+- Requires `flutter_riverpod ^3.5.0` and `riverpod_annotation ^4.0.8`. Generated providers now match riverpod 3.5's `runBuild` signature; 2.4.2 failed to compile against riverpod 3.4+ (forced by Flutter 3.50).
+
+### Changed
+
+- Regenerated all `.g.dart` / `.freezed.dart` files with `riverpod_generator ^4.0.10`, `freezed ^4.0.1` and `easy_copy_with ^5.0.0`.
+- Removed `custom_lint` and `riverpod_lint` (incompatible with the analyzer required by Flutter 3.50).
+
 ## 2.4.2
 
 ### Added

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'security_state.dart';
@@ -9,6 +9,7 @@ part of 'security_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $SecurityStateCopyWith<SecurityState> get copyWith => _$SecurityStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SecurityState&&(identical(other.pin, pin) || other.pin == pin)&&(identical(other.confirmPin, confirmPin) || other.confirmPin == confirmPin)&&(identical(other.stepView, stepView) || other.stepView == stepView)&&(identical(other.pinLength, pinLength) || other.pinLength == pinLength)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isSessionUnlocked, isSessionUnlocked) || other.isSessionUnlocked == isSessionUnlocked)&&(identical(other.pinType, pinType) || other.pinType == pinType)&&(identical(other.error, error) || other.error == error));
+  final _this = this as SecurityState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SecurityState&&(identical(other.pin, _this.pin) || other.pin == _this.pin)&&(identical(other.confirmPin, _this.confirmPin) || other.confirmPin == _this.confirmPin)&&(identical(other.stepView, _this.stepView) || other.stepView == _this.stepView)&&(identical(other.pinLength, _this.pinLength) || other.pinLength == _this.pinLength)&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.isSessionUnlocked, _this.isSessionUnlocked) || other.isSessionUnlocked == _this.isSessionUnlocked)&&(identical(other.pinType, _this.pinType) || other.pinType == _this.pinType)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,pin,confirmPin,stepView,pinLength,isLoading,isSessionUnlocked,pinType,error);
+int get hashCode {
+  final _this = this as SecurityState;
+  return Object.hash(runtimeType,_this.pin,_this.confirmPin,_this.stepView,_this.pinLength,_this.isLoading,_this.isSessionUnlocked,_this.pinType,_this.error);
+}
 
 @override
 String toString() {
-  return 'SecurityState(pin: $pin, confirmPin: $confirmPin, stepView: $stepView, pinLength: $pinLength, isLoading: $isLoading, isSessionUnlocked: $isSessionUnlocked, pinType: $pinType, error: $error)';
+  final _this = this as SecurityState;
+  return 'SecurityState(pin: ${_this.pin}, confirmPin: ${_this.confirmPin}, stepView: ${_this.stepView}, pinLength: ${_this.pinLength}, isLoading: ${_this.isLoading}, isSessionUnlocked: ${_this.isSessionUnlocked}, pinType: ${_this.pinType}, error: ${_this.error})';
 }
 
 
@@ -63,7 +69,7 @@ class _$SecurityStateCopyWithImpl<$Res>
 /// Create a copy of SecurityState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? pin = freezed,Object? confirmPin = freezed,Object? stepView = freezed,Object? pinLength = null,Object? isLoading = null,Object? isSessionUnlocked = null,Object? pinType = null,Object? error = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SecurityState(
 pin: freezed == pin ? _self.pin : pin // ignore: cast_nullable_to_non_nullable
 as String?,confirmPin: freezed == confirmPin ? _self.confirmPin : confirmPin // ignore: cast_nullable_to_non_nullable
 as String?,stepView: freezed == stepView ? _self.stepView : stepView // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ _$SecurityStateCopyWith<_SecurityState> get copyWith => __$SecurityStateCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SecurityState&&(identical(other.pin, pin) || other.pin == pin)&&(identical(other.confirmPin, confirmPin) || other.confirmPin == confirmPin)&&(identical(other.stepView, stepView) || other.stepView == stepView)&&(identical(other.pinLength, pinLength) || other.pinLength == pinLength)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isSessionUnlocked, isSessionUnlocked) || other.isSessionUnlocked == isSessionUnlocked)&&(identical(other.pinType, pinType) || other.pinType == pinType)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SecurityState&&(identical(other.pin, pin) || other.pin == pin)&&(identical(other.confirmPin, confirmPin) || other.confirmPin == confirmPin)&&(identical(other.stepView, stepView) || other.stepView == stepView)&&(identical(other.pinLength, pinLength) || other.pinLength == pinLength)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isSessionUnlocked, isSessionUnlocked) || other.isSessionUnlocked == isSessionUnlocked)&&(identical(other.pinType, pinType) || other.pinType == pinType)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,pin,confirmPin,stepView,pinLength,isLoading,isSessionUnlocked,pinType,error);
+int get hashCode {
+    return Object.hash(runtimeType,pin,confirmPin,stepView,pinLength,isLoading,isSessionUnlocked,pinType,error);
+}
 
 @override
 String toString() {
-  return 'SecurityState(pin: $pin, confirmPin: $confirmPin, stepView: $stepView, pinLength: $pinLength, isLoading: $isLoading, isSessionUnlocked: $isSessionUnlocked, pinType: $pinType, error: $error)';
+    return 'SecurityState(pin: $pin, confirmPin: $confirmPin, stepView: $stepView, pinLength: $pinLength, isLoading: $isLoading, isSessionUnlocked: $isSessionUnlocked, pinType: $pinType, error: $error)';
 }
 
 

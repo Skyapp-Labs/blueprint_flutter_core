@@ -17,7 +17,12 @@ typedef FxShellStyleCopyWithFn =
       FloatingActionButtonLocation floatingActionButtonLocation,
     });
 
-const Object _fxShellStyleCopyWithPlaceholder = Object();
+final class _FxShellStyleCopyWithPlaceholder {
+  const _FxShellStyleCopyWithPlaceholder();
+}
+
+const Object _fxShellStyleCopyWithPlaceholder =
+    _FxShellStyleCopyWithPlaceholder();
 
 extension FxShellStyleCopyWith on FxShellStyle {
   FxShellStyleCopyWithFn get copyWith {
@@ -63,6 +68,6 @@ extension FxShellStyleCopyWith on FxShellStyle {
       );
     }
 
-    return copyWithFn as FxShellStyleCopyWithFn;
+    return copyWithFn;
   }
 }

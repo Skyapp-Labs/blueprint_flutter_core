@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'login_with_token_payload.dart';
@@ -9,6 +9,7 @@ part of 'login_with_token_payload.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LoginWithTokenPayloadCopyWith<LoginWithTokenPayload> get copyWith => _$LoginWit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoginWithTokenPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken));
+  final _this = this as LoginWithTokenPayload;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoginWithTokenPayload&&(identical(other.verificationToken, _this.verificationToken) || other.verificationToken == _this.verificationToken));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationToken);
+int get hashCode {
+  final _this = this as LoginWithTokenPayload;
+  return Object.hash(runtimeType,_this.verificationToken);
+}
 
 @override
 String toString() {
-  return 'LoginWithTokenPayload(verificationToken: $verificationToken)';
+  final _this = this as LoginWithTokenPayload;
+  return 'LoginWithTokenPayload(verificationToken: ${_this.verificationToken})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LoginWithTokenPayloadCopyWithImpl<$Res>
 /// Create a copy of LoginWithTokenPayload
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? verificationToken = null,}) {
-  return _then(_self.copyWith(
+  return _then(LoginWithTokenPayload(
 verificationToken: null == verificationToken ? _self.verificationToken : verificationToken // ignore: cast_nullable_to_non_nullable
 as String,
   ));
@@ -227,16 +233,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginWithTokenPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginWithTokenPayload&&(identical(other.verificationToken, verificationToken) || other.verificationToken == verificationToken));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,verificationToken);
+int get hashCode {
+    return Object.hash(runtimeType,verificationToken);
+}
 
 @override
 String toString() {
-  return 'LoginWithTokenPayload(verificationToken: $verificationToken)';
+    return 'LoginWithTokenPayload(verificationToken: $verificationToken)';
 }
 
 

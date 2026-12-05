@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'pagination_meta.dart';
@@ -9,6 +9,7 @@ part of 'pagination_meta.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $PaginationMetaCopyWith<PaginationMeta> get copyWith => _$PaginationMetaCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PaginationMeta&&(identical(other.total, total) || other.total == total)&&(identical(other.page, page) || other.page == page)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.totalPages, totalPages) || other.totalPages == totalPages));
+  final _this = this as PaginationMeta;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PaginationMeta&&(identical(other.total, _this.total) || other.total == _this.total)&&(identical(other.page, _this.page) || other.page == _this.page)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.totalPages, _this.totalPages) || other.totalPages == _this.totalPages));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,total,page,limit,totalPages);
+int get hashCode {
+  final _this = this as PaginationMeta;
+  return Object.hash(runtimeType,_this.total,_this.page,_this.limit,_this.totalPages);
+}
 
 @override
 String toString() {
-  return 'PaginationMeta(total: $total, page: $page, limit: $limit, totalPages: $totalPages)';
+  final _this = this as PaginationMeta;
+  return 'PaginationMeta(total: ${_this.total}, page: ${_this.page}, limit: ${_this.limit}, totalPages: ${_this.totalPages})';
 }
 
 
@@ -66,7 +72,7 @@ class _$PaginationMetaCopyWithImpl<$Res>
 /// Create a copy of PaginationMeta
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? total = null,Object? page = null,Object? limit = null,Object? totalPages = null,}) {
-  return _then(_self.copyWith(
+  return _then(PaginationMeta(
 total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as int,page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
 as int,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PaginationMeta&&(identical(other.total, total) || other.total == total)&&(identical(other.page, page) || other.page == page)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.totalPages, totalPages) || other.totalPages == totalPages));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PaginationMeta&&(identical(other.total, total) || other.total == total)&&(identical(other.page, page) || other.page == page)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.totalPages, totalPages) || other.totalPages == totalPages));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,total,page,limit,totalPages);
+int get hashCode {
+    return Object.hash(runtimeType,total,page,limit,totalPages);
+}
 
 @override
 String toString() {
-  return 'PaginationMeta(total: $total, page: $page, limit: $limit, totalPages: $totalPages)';
+    return 'PaginationMeta(total: $total, page: $page, limit: $limit, totalPages: $totalPages)';
 }
 
 

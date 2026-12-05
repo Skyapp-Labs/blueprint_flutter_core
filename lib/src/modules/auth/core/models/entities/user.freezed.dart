@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'user.dart';
@@ -9,6 +9,7 @@ part of 'user.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UserCopyWith<User> get copyWith => _$UserCopyWithImpl<User>(this as User, _$ide
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is User&&(identical(other.id, id) || other.id == id)&&(identical(other.onboardingStep, onboardingStep) || other.onboardingStep == onboardingStep)&&(identical(other.isEmailVerified, isEmailVerified) || other.isEmailVerified == isEmailVerified)&&(identical(other.isPhoneVerified, isPhoneVerified) || other.isPhoneVerified == isPhoneVerified)&&(identical(other.isProfileCompleted, isProfileCompleted) || other.isProfileCompleted == isProfileCompleted)&&(identical(other.status, status) || other.status == status)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.username, username) || other.username == username)&&(identical(other.email, email) || other.email == email)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other.roles, roles));
+  final _this = this as User;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is User&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.onboardingStep, _this.onboardingStep) || other.onboardingStep == _this.onboardingStep)&&(identical(other.isEmailVerified, _this.isEmailVerified) || other.isEmailVerified == _this.isEmailVerified)&&(identical(other.isPhoneVerified, _this.isPhoneVerified) || other.isPhoneVerified == _this.isPhoneVerified)&&(identical(other.isProfileCompleted, _this.isProfileCompleted) || other.isProfileCompleted == _this.isProfileCompleted)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.firstName, _this.firstName) || other.firstName == _this.firstName)&&(identical(other.lastName, _this.lastName) || other.lastName == _this.lastName)&&(identical(other.username, _this.username) || other.username == _this.username)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.phoneNumber, _this.phoneNumber) || other.phoneNumber == _this.phoneNumber)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&const DeepCollectionEquality().equals(other.roles, _this.roles));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,onboardingStep,isEmailVerified,isPhoneVerified,isProfileCompleted,status,displayName,firstName,lastName,username,email,phoneNumber,countryCode,const DeepCollectionEquality().hash(roles));
+int get hashCode {
+  final _this = this as User;
+  return Object.hash(runtimeType,_this.id,_this.onboardingStep,_this.isEmailVerified,_this.isPhoneVerified,_this.isProfileCompleted,_this.status,_this.displayName,_this.firstName,_this.lastName,_this.username,_this.email,_this.phoneNumber,_this.countryCode,const DeepCollectionEquality().hash(_this.roles));
+}
 
 @override
 String toString() {
-  return 'User(id: $id, onboardingStep: $onboardingStep, isEmailVerified: $isEmailVerified, isPhoneVerified: $isPhoneVerified, isProfileCompleted: $isProfileCompleted, status: $status, displayName: $displayName, firstName: $firstName, lastName: $lastName, username: $username, email: $email, phoneNumber: $phoneNumber, countryCode: $countryCode, roles: $roles)';
+  final _this = this as User;
+  return 'User(id: ${_this.id}, onboardingStep: ${_this.onboardingStep}, isEmailVerified: ${_this.isEmailVerified}, isPhoneVerified: ${_this.isPhoneVerified}, isProfileCompleted: ${_this.isProfileCompleted}, status: ${_this.status}, displayName: ${_this.displayName}, firstName: ${_this.firstName}, lastName: ${_this.lastName}, username: ${_this.username}, email: ${_this.email}, phoneNumber: ${_this.phoneNumber}, countryCode: ${_this.countryCode}, roles: ${_this.roles})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UserCopyWithImpl<$Res>
 /// Create a copy of User
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? onboardingStep = null,Object? isEmailVerified = null,Object? isPhoneVerified = null,Object? isProfileCompleted = null,Object? status = null,Object? displayName = null,Object? firstName = freezed,Object? lastName = freezed,Object? username = freezed,Object? email = freezed,Object? phoneNumber = freezed,Object? countryCode = freezed,Object? roles = null,}) {
-  return _then(_self.copyWith(
+  return _then(User(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,onboardingStep: null == onboardingStep ? _self.onboardingStep : onboardingStep // ignore: cast_nullable_to_non_nullable
 as int,isEmailVerified: null == isEmailVerified ? _self.isEmailVerified : isEmailVerified // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.id,_that.onboardingStep,_that.isEmailVerified,_that.isPhon
 @JsonSerializable()
 
 class _User extends User {
-  const _User({required this.id, required this.onboardingStep, required this.isEmailVerified, required this.isPhoneVerified, required this.isProfileCompleted, required this.status, required this.displayName, this.firstName, this.lastName, this.username, this.email, this.phoneNumber, this.countryCode, final  List<String> roles = const []}): _roles = roles,super._();
+  const _User({required this.id, required this.onboardingStep, required this.isEmailVerified, required this.isPhoneVerified, required this.isProfileCompleted, required this.status, required this.displayName, this.firstName, this.lastName, this.username, this.email, this.phoneNumber, this.countryCode,  List<String> roles = const []}): _roles = roles,super._();
   factory _User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
 
 @override final  String id;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _User&&(identical(other.id, id) || other.id == id)&&(identical(other.onboardingStep, onboardingStep) || other.onboardingStep == onboardingStep)&&(identical(other.isEmailVerified, isEmailVerified) || other.isEmailVerified == isEmailVerified)&&(identical(other.isPhoneVerified, isPhoneVerified) || other.isPhoneVerified == isPhoneVerified)&&(identical(other.isProfileCompleted, isProfileCompleted) || other.isProfileCompleted == isProfileCompleted)&&(identical(other.status, status) || other.status == status)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.username, username) || other.username == username)&&(identical(other.email, email) || other.email == email)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other._roles, _roles));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _User&&(identical(other.id, id) || other.id == id)&&(identical(other.onboardingStep, onboardingStep) || other.onboardingStep == onboardingStep)&&(identical(other.isEmailVerified, isEmailVerified) || other.isEmailVerified == isEmailVerified)&&(identical(other.isPhoneVerified, isPhoneVerified) || other.isPhoneVerified == isPhoneVerified)&&(identical(other.isProfileCompleted, isProfileCompleted) || other.isProfileCompleted == isProfileCompleted)&&(identical(other.status, status) || other.status == status)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.username, username) || other.username == username)&&(identical(other.email, email) || other.email == email)&&(identical(other.phoneNumber, phoneNumber) || other.phoneNumber == phoneNumber)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other.roles, _roles));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,onboardingStep,isEmailVerified,isPhoneVerified,isProfileCompleted,status,displayName,firstName,lastName,username,email,phoneNumber,countryCode,const DeepCollectionEquality().hash(_roles));
+int get hashCode {
+    return Object.hash(runtimeType,id,onboardingStep,isEmailVerified,isPhoneVerified,isProfileCompleted,status,displayName,firstName,lastName,username,email,phoneNumber,countryCode,const DeepCollectionEquality().hash(_roles));
+}
 
 @override
 String toString() {
-  return 'User(id: $id, onboardingStep: $onboardingStep, isEmailVerified: $isEmailVerified, isPhoneVerified: $isPhoneVerified, isProfileCompleted: $isProfileCompleted, status: $status, displayName: $displayName, firstName: $firstName, lastName: $lastName, username: $username, email: $email, phoneNumber: $phoneNumber, countryCode: $countryCode, roles: $roles)';
+    return 'User(id: $id, onboardingStep: $onboardingStep, isEmailVerified: $isEmailVerified, isPhoneVerified: $isPhoneVerified, isProfileCompleted: $isProfileCompleted, status: $status, displayName: $displayName, firstName: $firstName, lastName: $lastName, username: $username, email: $email, phoneNumber: $phoneNumber, countryCode: $countryCode, roles: $roles)';
 }
 
 

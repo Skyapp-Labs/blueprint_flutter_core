@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'fx_shell_state.dart';
@@ -9,6 +9,7 @@ part of 'fx_shell_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $FxShellStateCopyWith<FxShellState> get copyWith => _$FxShellStateCopyWithImpl<F
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxShellState&&(identical(other.currentPane, currentPane) || other.currentPane == currentPane)&&const DeepCollectionEquality().equals(other.dockPanes, dockPanes)&&const DeepCollectionEquality().equals(other.drawerPanes, drawerPanes)&&const DeepCollectionEquality().equals(other.endDrawerPanes, endDrawerPanes)&&const DeepCollectionEquality().equals(other.registry, registry)&&const DeepCollectionEquality().equals(other.history, history));
+  final _this = this as FxShellState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxShellState&&(identical(other.currentPane, _this.currentPane) || other.currentPane == _this.currentPane)&&const DeepCollectionEquality().equals(other.dockPanes, _this.dockPanes)&&const DeepCollectionEquality().equals(other.drawerPanes, _this.drawerPanes)&&const DeepCollectionEquality().equals(other.endDrawerPanes, _this.endDrawerPanes)&&const DeepCollectionEquality().equals(other.registry, _this.registry)&&const DeepCollectionEquality().equals(other.history, _this.history));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,currentPane,const DeepCollectionEquality().hash(dockPanes),const DeepCollectionEquality().hash(drawerPanes),const DeepCollectionEquality().hash(endDrawerPanes),const DeepCollectionEquality().hash(registry),const DeepCollectionEquality().hash(history));
+int get hashCode {
+  final _this = this as FxShellState;
+  return Object.hash(runtimeType,_this.currentPane,const DeepCollectionEquality().hash(_this.dockPanes),const DeepCollectionEquality().hash(_this.drawerPanes),const DeepCollectionEquality().hash(_this.endDrawerPanes),const DeepCollectionEquality().hash(_this.registry),const DeepCollectionEquality().hash(_this.history));
+}
 
 @override
 String toString() {
-  return 'FxShellState(currentPane: $currentPane, dockPanes: $dockPanes, drawerPanes: $drawerPanes, endDrawerPanes: $endDrawerPanes, registry: $registry, history: $history)';
+  final _this = this as FxShellState;
+  return 'FxShellState(currentPane: ${_this.currentPane}, dockPanes: ${_this.dockPanes}, drawerPanes: ${_this.drawerPanes}, endDrawerPanes: ${_this.endDrawerPanes}, registry: ${_this.registry}, history: ${_this.history})';
 }
 
 
@@ -63,7 +69,7 @@ class _$FxShellStateCopyWithImpl<$Res>
 /// Create a copy of FxShellState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? currentPane = freezed,Object? dockPanes = null,Object? drawerPanes = null,Object? endDrawerPanes = null,Object? registry = null,Object? history = null,}) {
-  return _then(_self.copyWith(
+  return _then(FxShellState(
 currentPane: freezed == currentPane ? _self.currentPane : currentPane // ignore: cast_nullable_to_non_nullable
 as FxPane?,dockPanes: null == dockPanes ? _self.dockPanes : dockPanes // ignore: cast_nullable_to_non_nullable
 as List<FxPane>,drawerPanes: null == drawerPanes ? _self.drawerPanes : drawerPanes // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.currentPane,_that.dockPanes,_that.drawerPanes,_that.endDra
 
 
 class _FxShellState extends FxShellState {
-  const _FxShellState({this.currentPane, final  List<FxPane> dockPanes = const [], final  List<FxPane> drawerPanes = const [], final  List<FxPane> endDrawerPanes = const [], final  List<FxPane> registry = const [], final  List<String> history = const []}): _dockPanes = dockPanes,_drawerPanes = drawerPanes,_endDrawerPanes = endDrawerPanes,_registry = registry,_history = history,super._();
+  const _FxShellState({this.currentPane,  List<FxPane> dockPanes = const [],  List<FxPane> drawerPanes = const [],  List<FxPane> endDrawerPanes = const [],  List<FxPane> registry = const [],  List<String> history = const []}): _dockPanes = dockPanes,_drawerPanes = drawerPanes,_endDrawerPanes = endDrawerPanes,_registry = registry,_history = history,super._();
   
 
 @override final  FxPane? currentPane;
@@ -261,16 +267,18 @@ _$FxShellStateCopyWith<_FxShellState> get copyWith => __$FxShellStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxShellState&&(identical(other.currentPane, currentPane) || other.currentPane == currentPane)&&const DeepCollectionEquality().equals(other._dockPanes, _dockPanes)&&const DeepCollectionEquality().equals(other._drawerPanes, _drawerPanes)&&const DeepCollectionEquality().equals(other._endDrawerPanes, _endDrawerPanes)&&const DeepCollectionEquality().equals(other._registry, _registry)&&const DeepCollectionEquality().equals(other._history, _history));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxShellState&&(identical(other.currentPane, currentPane) || other.currentPane == currentPane)&&const DeepCollectionEquality().equals(other.dockPanes, _dockPanes)&&const DeepCollectionEquality().equals(other.drawerPanes, _drawerPanes)&&const DeepCollectionEquality().equals(other.endDrawerPanes, _endDrawerPanes)&&const DeepCollectionEquality().equals(other.registry, _registry)&&const DeepCollectionEquality().equals(other.history, _history));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,currentPane,const DeepCollectionEquality().hash(_dockPanes),const DeepCollectionEquality().hash(_drawerPanes),const DeepCollectionEquality().hash(_endDrawerPanes),const DeepCollectionEquality().hash(_registry),const DeepCollectionEquality().hash(_history));
+int get hashCode {
+    return Object.hash(runtimeType,currentPane,const DeepCollectionEquality().hash(_dockPanes),const DeepCollectionEquality().hash(_drawerPanes),const DeepCollectionEquality().hash(_endDrawerPanes),const DeepCollectionEquality().hash(_registry),const DeepCollectionEquality().hash(_history));
+}
 
 @override
 String toString() {
-  return 'FxShellState(currentPane: $currentPane, dockPanes: $dockPanes, drawerPanes: $drawerPanes, endDrawerPanes: $endDrawerPanes, registry: $registry, history: $history)';
+    return 'FxShellState(currentPane: $currentPane, dockPanes: $dockPanes, drawerPanes: $drawerPanes, endDrawerPanes: $endDrawerPanes, registry: $registry, history: $history)';
 }
 
 

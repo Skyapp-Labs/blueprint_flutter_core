@@ -38,12 +38,10 @@ dev_dependencies:
   # Code generation
   build_runner: ^2.4.15
   riverpod_generator: ^4.0.0+1
-  freezed: ^3.0.0
+  freezed: ^4.0.1
   json_serializable: ^6.9.5
 
   # Riverpod linting
-  custom_lint: ^0.8.1
-  riverpod_lint: ^3.1.0
 
 flutter:
   uses-material-design: true

@@ -48,7 +48,7 @@ abstract class _$PhoneStepController extends $Notifier<PhoneStepState> {
   PhoneStepState build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<PhoneStepState, PhoneStepState>;
     final element =
         ref.element
@@ -58,6 +58,6 @@ abstract class _$PhoneStepController extends $Notifier<PhoneStepState> {
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'auth_flow_state.dart';
@@ -9,6 +9,7 @@ part of 'auth_flow_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $AuthFlowStateCopyWith<AuthFlowState> get copyWith => _$AuthFlowStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthFlowState&&(identical(other.authMethod, authMethod) || other.authMethod == authMethod)&&(identical(other.step, step) || other.step == step)&&(identical(other.previousStep, previousStep) || other.previousStep == previousStep)&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.email, email) || other.email == email)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.sendOtpResponse, sendOtpResponse) || other.sendOtpResponse == sendOtpResponse)&&(identical(other.verifyOtpResponse, verifyOtpResponse) || other.verifyOtpResponse == verifyOtpResponse));
+  final _this = this as AuthFlowState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthFlowState&&(identical(other.authMethod, _this.authMethod) || other.authMethod == _this.authMethod)&&(identical(other.step, _this.step) || other.step == _this.step)&&(identical(other.previousStep, _this.previousStep) || other.previousStep == _this.previousStep)&&(identical(other.phone, _this.phone) || other.phone == _this.phone)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&(identical(other.formattedPhone, _this.formattedPhone) || other.formattedPhone == _this.formattedPhone)&&(identical(other.sendOtpResponse, _this.sendOtpResponse) || other.sendOtpResponse == _this.sendOtpResponse)&&(identical(other.verifyOtpResponse, _this.verifyOtpResponse) || other.verifyOtpResponse == _this.verifyOtpResponse));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,authMethod,step,previousStep,phone,email,countryCode,formattedPhone,sendOtpResponse,verifyOtpResponse);
+int get hashCode {
+  final _this = this as AuthFlowState;
+  return Object.hash(runtimeType,_this.authMethod,_this.step,_this.previousStep,_this.phone,_this.email,_this.countryCode,_this.formattedPhone,_this.sendOtpResponse,_this.verifyOtpResponse);
+}
 
 @override
 String toString() {
-  return 'AuthFlowState(authMethod: $authMethod, step: $step, previousStep: $previousStep, phone: $phone, email: $email, countryCode: $countryCode, formattedPhone: $formattedPhone, sendOtpResponse: $sendOtpResponse, verifyOtpResponse: $verifyOtpResponse)';
+  final _this = this as AuthFlowState;
+  return 'AuthFlowState(authMethod: ${_this.authMethod}, step: ${_this.step}, previousStep: ${_this.previousStep}, phone: ${_this.phone}, email: ${_this.email}, countryCode: ${_this.countryCode}, formattedPhone: ${_this.formattedPhone}, sendOtpResponse: ${_this.sendOtpResponse}, verifyOtpResponse: ${_this.verifyOtpResponse})';
 }
 
 
@@ -63,7 +69,7 @@ class _$AuthFlowStateCopyWithImpl<$Res>
 /// Create a copy of AuthFlowState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? authMethod = freezed,Object? step = freezed,Object? previousStep = freezed,Object? phone = freezed,Object? email = freezed,Object? countryCode = freezed,Object? formattedPhone = freezed,Object? sendOtpResponse = freezed,Object? verifyOtpResponse = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AuthFlowState(
 authMethod: freezed == authMethod ? _self.authMethod : authMethod // ignore: cast_nullable_to_non_nullable
 as AuthMethod?,step: freezed == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
 as AuthStep?,previousStep: freezed == previousStep ? _self.previousStep : previousStep // ignore: cast_nullable_to_non_nullable
@@ -261,16 +267,18 @@ _$AuthFlowStateCopyWith<_AuthFlowState> get copyWith => __$AuthFlowStateCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthFlowState&&(identical(other.authMethod, authMethod) || other.authMethod == authMethod)&&(identical(other.step, step) || other.step == step)&&(identical(other.previousStep, previousStep) || other.previousStep == previousStep)&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.email, email) || other.email == email)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.sendOtpResponse, sendOtpResponse) || other.sendOtpResponse == sendOtpResponse)&&(identical(other.verifyOtpResponse, verifyOtpResponse) || other.verifyOtpResponse == verifyOtpResponse));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthFlowState&&(identical(other.authMethod, authMethod) || other.authMethod == authMethod)&&(identical(other.step, step) || other.step == step)&&(identical(other.previousStep, previousStep) || other.previousStep == previousStep)&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.email, email) || other.email == email)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.sendOtpResponse, sendOtpResponse) || other.sendOtpResponse == sendOtpResponse)&&(identical(other.verifyOtpResponse, verifyOtpResponse) || other.verifyOtpResponse == verifyOtpResponse));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,authMethod,step,previousStep,phone,email,countryCode,formattedPhone,sendOtpResponse,verifyOtpResponse);
+int get hashCode {
+    return Object.hash(runtimeType,authMethod,step,previousStep,phone,email,countryCode,formattedPhone,sendOtpResponse,verifyOtpResponse);
+}
 
 @override
 String toString() {
-  return 'AuthFlowState(authMethod: $authMethod, step: $step, previousStep: $previousStep, phone: $phone, email: $email, countryCode: $countryCode, formattedPhone: $formattedPhone, sendOtpResponse: $sendOtpResponse, verifyOtpResponse: $verifyOtpResponse)';
+    return 'AuthFlowState(authMethod: $authMethod, step: $step, previousStep: $previousStep, phone: $phone, email: $email, countryCode: $countryCode, formattedPhone: $formattedPhone, sendOtpResponse: $sendOtpResponse, verifyOtpResponse: $verifyOtpResponse)';
 }
 
 

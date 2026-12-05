@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'fx_device_registration.dart';
@@ -9,6 +9,7 @@ part of 'fx_device_registration.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FxDeviceRegistrationCopyWith<FxDeviceRegistration> get copyWith => _$FxDeviceRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxDeviceRegistration&&(identical(other.fcmToken, fcmToken) || other.fcmToken == fcmToken)&&(identical(other.deviceType, deviceType) || other.deviceType == deviceType)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName));
+  final _this = this as FxDeviceRegistration;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FxDeviceRegistration&&(identical(other.fcmToken, _this.fcmToken) || other.fcmToken == _this.fcmToken)&&(identical(other.deviceType, _this.deviceType) || other.deviceType == _this.deviceType)&&(identical(other.deviceName, _this.deviceName) || other.deviceName == _this.deviceName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,fcmToken,deviceType,deviceName);
+int get hashCode {
+  final _this = this as FxDeviceRegistration;
+  return Object.hash(runtimeType,_this.fcmToken,_this.deviceType,_this.deviceName);
+}
 
 @override
 String toString() {
-  return 'FxDeviceRegistration(fcmToken: $fcmToken, deviceType: $deviceType, deviceName: $deviceName)';
+  final _this = this as FxDeviceRegistration;
+  return 'FxDeviceRegistration(fcmToken: ${_this.fcmToken}, deviceType: ${_this.deviceType}, deviceName: ${_this.deviceName})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FxDeviceRegistrationCopyWithImpl<$Res>
 /// Create a copy of FxDeviceRegistration
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? fcmToken = null,Object? deviceType = null,Object? deviceName = null,}) {
-  return _then(_self.copyWith(
+  return _then(FxDeviceRegistration(
 fcmToken: null == fcmToken ? _self.fcmToken : fcmToken // ignore: cast_nullable_to_non_nullable
 as String,deviceType: null == deviceType ? _self.deviceType : deviceType // ignore: cast_nullable_to_non_nullable
 as DeviceType,deviceName: null == deviceName ? _self.deviceName : deviceName // ignore: cast_nullable_to_non_nullable
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxDeviceRegistration&&(identical(other.fcmToken, fcmToken) || other.fcmToken == fcmToken)&&(identical(other.deviceType, deviceType) || other.deviceType == deviceType)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FxDeviceRegistration&&(identical(other.fcmToken, fcmToken) || other.fcmToken == fcmToken)&&(identical(other.deviceType, deviceType) || other.deviceType == deviceType)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,fcmToken,deviceType,deviceName);
+int get hashCode {
+    return Object.hash(runtimeType,fcmToken,deviceType,deviceName);
+}
 
 @override
 String toString() {
-  return 'FxDeviceRegistration(fcmToken: $fcmToken, deviceType: $deviceType, deviceName: $deviceName)';
+    return 'FxDeviceRegistration(fcmToken: $fcmToken, deviceType: $deviceType, deviceName: $deviceName)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'pin_status_dto.dart';
@@ -9,6 +9,7 @@ part of 'pin_status_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $PinStatusDtoCopyWith<PinStatusDto> get copyWith => _$PinStatusDtoCopyWithImpl<P
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PinStatusDto&&(identical(other.isSet, isSet) || other.isSet == isSet)&&(identical(other.isLocked, isLocked) || other.isLocked == isLocked)&&(identical(other.type, type) || other.type == type)&&(identical(other.length, length) || other.length == length));
+  final _this = this as PinStatusDto;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PinStatusDto&&(identical(other.isSet, _this.isSet) || other.isSet == _this.isSet)&&(identical(other.isLocked, _this.isLocked) || other.isLocked == _this.isLocked)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.length, _this.length) || other.length == _this.length));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,isSet,isLocked,type,length);
+int get hashCode {
+  final _this = this as PinStatusDto;
+  return Object.hash(runtimeType,_this.isSet,_this.isLocked,_this.type,_this.length);
+}
 
 @override
 String toString() {
-  return 'PinStatusDto(isSet: $isSet, isLocked: $isLocked, type: $type, length: $length)';
+  final _this = this as PinStatusDto;
+  return 'PinStatusDto(isSet: ${_this.isSet}, isLocked: ${_this.isLocked}, type: ${_this.type}, length: ${_this.length})';
 }
 
 
@@ -66,7 +72,7 @@ class _$PinStatusDtoCopyWithImpl<$Res>
 /// Create a copy of PinStatusDto
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? isSet = null,Object? isLocked = null,Object? type = null,Object? length = null,}) {
-  return _then(_self.copyWith(
+  return _then(PinStatusDto(
 isSet: null == isSet ? _self.isSet : isSet // ignore: cast_nullable_to_non_nullable
 as bool,isLocked: null == isLocked ? _self.isLocked : isLocked // ignore: cast_nullable_to_non_nullable
 as bool,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PinStatusDto&&(identical(other.isSet, isSet) || other.isSet == isSet)&&(identical(other.isLocked, isLocked) || other.isLocked == isLocked)&&(identical(other.type, type) || other.type == type)&&(identical(other.length, length) || other.length == length));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PinStatusDto&&(identical(other.isSet, isSet) || other.isSet == isSet)&&(identical(other.isLocked, isLocked) || other.isLocked == isLocked)&&(identical(other.type, type) || other.type == type)&&(identical(other.length, length) || other.length == length));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,isSet,isLocked,type,length);
+int get hashCode {
+    return Object.hash(runtimeType,isSet,isLocked,type,length);
+}
 
 @override
 String toString() {
-  return 'PinStatusDto(isSet: $isSet, isLocked: $isLocked, type: $type, length: $length)';
+    return 'PinStatusDto(isSet: $isSet, isLocked: $isLocked, type: $type, length: $length)';
 }
 
 

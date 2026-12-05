@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'phone_step_state.dart';
@@ -9,6 +9,7 @@ part of 'phone_step_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $PhoneStepStateCopyWith<PhoneStepState> get copyWith => _$PhoneStepStateCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PhoneStepState&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
+  final _this = this as PhoneStepState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PhoneStepState&&(identical(other.phone, _this.phone) || other.phone == _this.phone)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&(identical(other.formattedPhone, _this.formattedPhone) || other.formattedPhone == _this.formattedPhone)&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,phone,countryCode,formattedPhone,isLoading,error);
+int get hashCode {
+  final _this = this as PhoneStepState;
+  return Object.hash(runtimeType,_this.phone,_this.countryCode,_this.formattedPhone,_this.isLoading,_this.error);
+}
 
 @override
 String toString() {
-  return 'PhoneStepState(phone: $phone, countryCode: $countryCode, formattedPhone: $formattedPhone, isLoading: $isLoading, error: $error)';
+  final _this = this as PhoneStepState;
+  return 'PhoneStepState(phone: ${_this.phone}, countryCode: ${_this.countryCode}, formattedPhone: ${_this.formattedPhone}, isLoading: ${_this.isLoading}, error: ${_this.error})';
 }
 
 
@@ -63,7 +69,7 @@ class _$PhoneStepStateCopyWithImpl<$Res>
 /// Create a copy of PhoneStepState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? phone = freezed,Object? countryCode = freezed,Object? formattedPhone = freezed,Object? isLoading = null,Object? error = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PhoneStepState(
 phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
 as String?,countryCode: freezed == countryCode ? _self.countryCode : countryCode // ignore: cast_nullable_to_non_nullable
 as String?,formattedPhone: freezed == formattedPhone ? _self.formattedPhone : formattedPhone // ignore: cast_nullable_to_non_nullable
@@ -229,16 +235,18 @@ _$PhoneStepStateCopyWith<_PhoneStepState> get copyWith => __$PhoneStepStateCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PhoneStepState&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PhoneStepState&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.formattedPhone, formattedPhone) || other.formattedPhone == formattedPhone)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,phone,countryCode,formattedPhone,isLoading,error);
+int get hashCode {
+    return Object.hash(runtimeType,phone,countryCode,formattedPhone,isLoading,error);
+}
 
 @override
 String toString() {
-  return 'PhoneStepState(phone: $phone, countryCode: $countryCode, formattedPhone: $formattedPhone, isLoading: $isLoading, error: $error)';
+    return 'PhoneStepState(phone: $phone, countryCode: $countryCode, formattedPhone: $formattedPhone, isLoading: $isLoading, error: $error)';
 }
 
 

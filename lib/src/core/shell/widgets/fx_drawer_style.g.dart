@@ -27,7 +27,12 @@ typedef FxDrawerStyleCopyWithFn =
       Duration animationDuration,
     });
 
-const Object _fxDrawerStyleCopyWithPlaceholder = Object();
+final class _FxDrawerStyleCopyWithPlaceholder {
+  const _FxDrawerStyleCopyWithPlaceholder();
+}
+
+const Object _fxDrawerStyleCopyWithPlaceholder =
+    _FxDrawerStyleCopyWithPlaceholder();
 
 extension FxDrawerStyleCopyWith on FxDrawerStyle {
   FxDrawerStyleCopyWithFn get copyWith {
@@ -113,6 +118,6 @@ extension FxDrawerStyleCopyWith on FxDrawerStyle {
       );
     }
 
-    return copyWithFn as FxDrawerStyleCopyWithFn;
+    return copyWithFn;
   }
 }

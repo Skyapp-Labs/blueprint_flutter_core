@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'change_password_payload.dart';
@@ -9,6 +9,7 @@ part of 'change_password_payload.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ChangePasswordPayloadCopyWith<ChangePasswordPayload> get copyWith => _$ChangePa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ChangePasswordPayload&&(identical(other.currentPassword, currentPassword) || other.currentPassword == currentPassword)&&(identical(other.newPassword, newPassword) || other.newPassword == newPassword));
+  final _this = this as ChangePasswordPayload;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ChangePasswordPayload&&(identical(other.currentPassword, _this.currentPassword) || other.currentPassword == _this.currentPassword)&&(identical(other.newPassword, _this.newPassword) || other.newPassword == _this.newPassword));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,currentPassword,newPassword);
+int get hashCode {
+  final _this = this as ChangePasswordPayload;
+  return Object.hash(runtimeType,_this.currentPassword,_this.newPassword);
+}
 
 @override
 String toString() {
-  return 'ChangePasswordPayload(currentPassword: $currentPassword, newPassword: $newPassword)';
+  final _this = this as ChangePasswordPayload;
+  return 'ChangePasswordPayload(currentPassword: ${_this.currentPassword}, newPassword: ${_this.newPassword})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ChangePasswordPayloadCopyWithImpl<$Res>
 /// Create a copy of ChangePasswordPayload
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? currentPassword = null,Object? newPassword = null,}) {
-  return _then(_self.copyWith(
+  return _then(ChangePasswordPayload(
 currentPassword: null == currentPassword ? _self.currentPassword : currentPassword // ignore: cast_nullable_to_non_nullable
 as String,newPassword: null == newPassword ? _self.newPassword : newPassword // ignore: cast_nullable_to_non_nullable
 as String,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordPayload&&(identical(other.currentPassword, currentPassword) || other.currentPassword == currentPassword)&&(identical(other.newPassword, newPassword) || other.newPassword == newPassword));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordPayload&&(identical(other.currentPassword, currentPassword) || other.currentPassword == currentPassword)&&(identical(other.newPassword, newPassword) || other.newPassword == newPassword));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,currentPassword,newPassword);
+int get hashCode {
+    return Object.hash(runtimeType,currentPassword,newPassword);
+}
 
 @override
 String toString() {
-  return 'ChangePasswordPayload(currentPassword: $currentPassword, newPassword: $newPassword)';
+    return 'ChangePasswordPayload(currentPassword: $currentPassword, newPassword: $newPassword)';
 }
 
 

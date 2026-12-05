@@ -15,7 +15,12 @@ typedef FxStateDataCopyWithFn =
       String? actionLabel,
     });
 
-const Object _fxStateDataCopyWithPlaceholder = Object();
+final class _FxStateDataCopyWithPlaceholder {
+  const _FxStateDataCopyWithPlaceholder();
+}
+
+const Object _fxStateDataCopyWithPlaceholder =
+    _FxStateDataCopyWithPlaceholder();
 
 extension FxStateDataCopyWith on FxStateData {
   FxStateDataCopyWithFn get copyWith {
@@ -46,6 +51,6 @@ extension FxStateDataCopyWith on FxStateData {
       );
     }
 
-    return copyWithFn as FxStateDataCopyWithFn;
+    return copyWithFn;
   }
 }

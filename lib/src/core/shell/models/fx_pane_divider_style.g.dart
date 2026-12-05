@@ -20,7 +20,12 @@ typedef FxPaneDividerStyleCopyWithFn =
       double strokeWidth,
     });
 
-const Object _fxPaneDividerStyleCopyWithPlaceholder = Object();
+final class _FxPaneDividerStyleCopyWithPlaceholder {
+  const _FxPaneDividerStyleCopyWithPlaceholder();
+}
+
+const Object _fxPaneDividerStyleCopyWithPlaceholder =
+    _FxPaneDividerStyleCopyWithPlaceholder();
 
 extension FxPaneDividerStyleCopyWith on FxPaneDividerStyle {
   FxPaneDividerStyleCopyWithFn get copyWith {
@@ -73,6 +78,6 @@ extension FxPaneDividerStyleCopyWith on FxPaneDividerStyle {
       );
     }
 
-    return copyWithFn as FxPaneDividerStyleCopyWithFn;
+    return copyWithFn;
   }
 }
