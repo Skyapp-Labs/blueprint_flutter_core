@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SendOtpPayload {
 
- String get phone;
+ String? get phone; String? get email; String? get channel;
 /// Create a copy of SendOtpPayload
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +30,20 @@ $SendOtpPayloadCopyWith<SendOtpPayload> get copyWith => _$SendOtpPayloadCopyWith
 @override
 bool operator ==(Object other) {
   final _this = this as SendOtpPayload;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SendOtpPayload&&(identical(other.phone, _this.phone) || other.phone == _this.phone));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SendOtpPayload&&(identical(other.phone, _this.phone) || other.phone == _this.phone)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.channel, _this.channel) || other.channel == _this.channel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as SendOtpPayload;
-  return Object.hash(runtimeType,_this.phone);
+  return Object.hash(runtimeType,_this.phone,_this.email,_this.channel);
 }
 
 @override
 String toString() {
   final _this = this as SendOtpPayload;
-  return 'SendOtpPayload(phone: ${_this.phone})';
+  return 'SendOtpPayload(phone: ${_this.phone}, email: ${_this.email}, channel: ${_this.channel})';
 }
 
 
@@ -54,7 +54,7 @@ abstract mixin class $SendOtpPayloadCopyWith<$Res>  {
   factory $SendOtpPayloadCopyWith(SendOtpPayload value, $Res Function(SendOtpPayload) _then) = _$SendOtpPayloadCopyWithImpl;
 @useResult
 $Res call({
- String phone
+ String? phone, String? email, String? channel
 });
 
 
@@ -71,10 +71,12 @@ class _$SendOtpPayloadCopyWithImpl<$Res>
 
 /// Create a copy of SendOtpPayload
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? phone = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? phone = freezed,Object? email = freezed,Object? channel = freezed,}) {
   return _then(SendOtpPayload(
-phone: null == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
-as String,
+phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
+as String?,email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String?,channel: freezed == channel ? _self.channel : channel // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 
@@ -159,10 +161,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String phone)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? phone,  String? email,  String? channel)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SendOtpPayload() when $default != null:
-return $default(_that.phone);case _:
+return $default(_that.phone,_that.email,_that.channel);case _:
   return orElse();
 
 }
@@ -180,10 +182,10 @@ return $default(_that.phone);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String phone)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? phone,  String? email,  String? channel)  $default,) {final _that = this;
 switch (_that) {
 case _SendOtpPayload():
-return $default(_that.phone);case _:
+return $default(_that.phone,_that.email,_that.channel);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -200,10 +202,10 @@ return $default(_that.phone);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String phone)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? phone,  String? email,  String? channel)?  $default,) {final _that = this;
 switch (_that) {
 case _SendOtpPayload() when $default != null:
-return $default(_that.phone);case _:
+return $default(_that.phone,_that.email,_that.channel);case _:
   return null;
 
 }
@@ -215,10 +217,12 @@ return $default(_that.phone);case _:
 @JsonSerializable()
 
 class _SendOtpPayload implements SendOtpPayload {
-  const _SendOtpPayload({required this.phone});
+  const _SendOtpPayload({this.phone, this.email, this.channel});
   factory _SendOtpPayload.fromJson(Map<String, dynamic> json) => _$SendOtpPayloadFromJson(json);
 
-@override final  String phone;
+@override final  String? phone;
+@override final  String? email;
+@override final  String? channel;
 
 /// Create a copy of SendOtpPayload
 /// with the given fields replaced by the non-null parameter values.
@@ -233,18 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SendOtpPayload&&(identical(other.phone, phone) || other.phone == phone));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SendOtpPayload&&(identical(other.phone, phone) || other.phone == phone)&&(identical(other.email, email) || other.email == email)&&(identical(other.channel, channel) || other.channel == channel));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,phone);
+    return Object.hash(runtimeType,phone,email,channel);
 }
 
 @override
 String toString() {
-    return 'SendOtpPayload(phone: $phone)';
+    return 'SendOtpPayload(phone: $phone, email: $email, channel: $channel)';
 }
 
 
@@ -255,7 +259,7 @@ abstract mixin class _$SendOtpPayloadCopyWith<$Res> implements $SendOtpPayloadCo
   factory _$SendOtpPayloadCopyWith(_SendOtpPayload value, $Res Function(_SendOtpPayload) _then) = __$SendOtpPayloadCopyWithImpl;
 @override @useResult
 $Res call({
- String phone
+ String? phone, String? email, String? channel
 });
 
 
@@ -272,10 +276,12 @@ class __$SendOtpPayloadCopyWithImpl<$Res>
 
 /// Create a copy of SendOtpPayload
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? phone = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? phone = freezed,Object? email = freezed,Object? channel = freezed,}) {
   return _then(_SendOtpPayload(
-phone: null == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
-as String,
+phone: freezed == phone ? _self.phone : phone // ignore: cast_nullable_to_non_nullable
+as String?,email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String?,channel: freezed == channel ? _self.channel : channel // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 

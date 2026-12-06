@@ -42,7 +42,10 @@ class PhoneStepController extends _$PhoneStepController {
 
     state = state.copyWith(isLoading: true, error: null);
 
-    final payload = SendOtpPayload(phone: state.phone!);
+    final isEmail = state.phone!.contains('@');
+    final payload = isEmail
+        ? SendOtpPayload(email: state.phone, channel: 'email')
+        : SendOtpPayload(phone: state.phone);
     final otpLength = ref.read(fxConfigProvider).otpLength;
     final result = await _service.sendOtp(payload, otpLength: otpLength);
 
@@ -50,7 +53,8 @@ class PhoneStepController extends _$PhoneStepController {
       success: (response) {
         final notifier = ref.read(authFlowControllerProvider.notifier);
         notifier.state = notifier.state.copyWith(
-          phone: state.phone,
+          phone: isEmail ? null : state.phone,
+          email: isEmail ? state.phone : null,
           countryCode: state.countryCode,
           formattedPhone: state.formattedPhone,
           sendOtpResponse: response,
