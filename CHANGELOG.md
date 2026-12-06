@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 3.0.1
+
+### Fixed
+
+- Email OTP sign-in: the phone step now sends `email` and `channel: "email"` to `/auth/send-otp` when the input contains `@`, instead of putting the email in `phone`. The address is stored as `email` in the auth flow state.
+- `SendOtpPayload.phone` is now optional; added optional `email` and `channel`.
+
 ## 3.0.0
 
 ### Breaking
