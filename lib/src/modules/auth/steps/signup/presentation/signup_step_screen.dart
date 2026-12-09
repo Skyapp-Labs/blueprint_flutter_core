@@ -1,7 +1,6 @@
 import 'package:blueprint_flutter_core/src/core/widgets/buttons/_buttons.dart';
 import 'package:blueprint_flutter_core/src/core/widgets/fx_context.dart';
 import 'package:blueprint_flutter_core/src/core/widgets/inputs/_inputs.dart';
-import 'package:blueprint_flutter_core/src/modules/auth/core/enums/auth_method.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/flow/auth_flow_controller.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/flow/steps/_steps.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/steps/signup/signup_step_controller.dart';
@@ -32,7 +31,7 @@ class _SignupStepScreenState extends ConsumerState<SignupStepScreen> with FxUiTo
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final authFlow = ref.read(authFlowControllerProvider);
       formGroup.setValues(phone: authFlow.phone, email: authFlow.email);
-      if(authFlow.authMethod == AuthMethod.phone) {
+      if(authFlow.verifyOtpResponse?.data.verificationToken != null) {
         formGroup = formGroup.hidePassword();
       }
       setState(() {});

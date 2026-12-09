@@ -6,7 +6,6 @@ import 'package:blueprint_flutter_core/src/modules/auth/core/models/dto/payload/
 import 'package:blueprint_flutter_core/src/modules/auth/core/services/otp_service.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/steps/otp/otp_step_controller.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/auth_controller.dart';
-import 'package:blueprint_flutter_core/src/modules/auth/core/enums/auth_method.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/core/services/auth_service.dart';
 import 'package:blueprint_flutter_core/src/modules/auth/flow/auth_flow.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
@@ -27,12 +26,11 @@ class SignupStepController extends _$SignupStepController {
 
   Future<void> onSignUpRequested(FxSignupFormGroup formGroup) async {
     final authFlow = ref.read(authFlowControllerProvider.notifier);
-    final isPhoneAuth = authFlow.currentAuthMethod == AuthMethod.phone;
     final verificationToken = authFlow.state.verifyOtpResponse?.data.verificationToken;
 
     final payload = SignupPayload(
       email: formGroup.email.value,
-      password: isPhoneAuth ? null : formGroup.password.value,
+      password: verificationToken != null ? null : formGroup.password.value,
       verificationToken: verificationToken,
       phoneNumber: formGroup.phone.value,
       profile: SignupProfilePayload(
