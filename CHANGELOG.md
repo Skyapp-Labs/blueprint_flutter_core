@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 3.0.2
+
+### Fixed
+
+- Sign-up: when finishing sign-up fails because the phone/email verification token expired (or was already used), a new code is sent to the same phone or email and the flow returns to the OTP step with "Your code expired. We sent you a new one.", instead of leaving the user stuck on an error.
+
 ## 3.0.1
 
 ### Fixed

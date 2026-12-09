@@ -36,6 +36,9 @@ class OtpStepController extends _$OtpStepController {
 
   int get _otpLength => ref.read(fxConfigProvider).otpLength;
 
+  /// Shows [message] on the OTP step (e.g. why the user was sent back here).
+  void showMessage(String message) => state = state.copyWith(error: message);
+
   void setOtp(String otp) {
     state = state.copyWith(otp: otp, error: null);
   }
